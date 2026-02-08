@@ -9,3 +9,7 @@ import random
 
 # Create list to store numbers
 hundred_nums = []
+
+# Append 100 random number from the range 1-10 to list hundred_nums
+for index in range(100):
+    hundred_nums.append(random.randint(1,10))
