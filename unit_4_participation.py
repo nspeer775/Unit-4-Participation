@@ -6,3 +6,6 @@ Use list comprehension to create a list of 100 random integers ranging 1-10. Pri
 """
 
 import random
+
+# Create list to store numbers
+hundred_nums = []
