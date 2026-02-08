@@ -15,3 +15,6 @@ hundred_nums = [random.randint(1,10) for index in range(100)]
 
 # Print the sum of hundred_nums list
 print(sum(hundred_nums))
+
+# Print the average of hundred_nums
+print(sum(hundred_nums)/100)
